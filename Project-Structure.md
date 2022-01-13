@@ -1,4 +1,4 @@
- ─╮
+`─╮
   ├─ app/              [0755] → PHP root
   │  ├─ Controller/           → controller classes for app/ajax endpoints (see routes.ini)
   │  ├─ Cron/                 → controller classes cronjob endpoints (see cron.ini)
@@ -44,4 +44,4 @@
   ├─ composer.json            → "Composer" package definition
   ├─ gulpfile.js              → "Gulp" task config (not used for production)
   ├─ package.json             → "Node.js" dependency config (not used for production)
-  └─ README.md                → This file :) (not used for production)
+  └─ README.md                → This file :) (not used for production)`
