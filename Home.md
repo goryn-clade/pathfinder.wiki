@@ -1,4 +1,4 @@
-# ![Pathfinder logo](favicon/favicon-32x32.png "Logo") *PATHFINDER*
+
 
 #### Mapping tool for [*EVE ONLINE*](https://www.eveonline.com)
 
